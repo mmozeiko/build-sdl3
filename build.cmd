@@ -56,7 +56,7 @@ set LIBVORBIS_VERSION=1.3.7
 set OPUS_VERSION=1.6.1
 set OPUSFILE_VERSION=0.12
 set FLAC_VERSION=1.5.0
-set MPG123_VERSION=1.33.7
+set MPG123_VERSION=1.34.0
 set LIBXMP_VERSION=4.7.4
 set LIBGME_VERSION=0.6.6
 set WAVPACK_VERSION=5.9.0
@@ -216,6 +216,7 @@ call git apply -p1 --directory=source/SDL_shadercross                           
 call git apply -p1 --directory=source/SDL_shadercross/external/DirectXShaderCompiler patches/DirectXShaderCompiler.patch || exit /b 1
 call git apply -p1 --directory=source/libjpeg-turbo-%LIBJPEGTURBO_VERSION%           patches/libjpeg-turbo.patch         || exit /b 1
 call git apply -p1 --directory=source/flac-%FLAC_VERSION%                            patches/flac.patch                  || exit /b 1
+call git apply -p1 --directory=source/mpg123-%MPG123_VERSION%                        patches/mpg123.patch                || exit /b 1
 
 rem
 rem MSVC Environment
